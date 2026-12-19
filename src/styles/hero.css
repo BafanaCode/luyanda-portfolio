@@ -177,7 +177,6 @@
 .photo__hint { font-size: 0.7rem; color: var(--text-muted); }
 .photo__corner { position: absolute; font-size: 0.7rem; color: var(--text-muted); }
 .photo__corner--tl { top: 0; left: 0; color: var(--accent); }
-.photo__corner--br { bottom: 0; right: 0; }
 
 @media (max-width: 860px) {
   .hero { min-height: auto; align-items: flex-start; }

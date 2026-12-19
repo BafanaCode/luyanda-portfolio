@@ -5,8 +5,6 @@ export const profile = {
   title: 'Graduate Software Developer',
   location: 'Kimberley, Northern Cape, South Africa',
   email: 'bafananhlapho20@gmail.com',
-  phone: '082 813 9008',
-  phoneHref: 'tel:+27828139008',
   github: 'https://github.com/BafanaCode',
   linkedin: 'https://www.linkedin.com/in/luyanda-bafana-nhlapho/',
   /** Drop your portrait at public/images/profile.jpg (also checks .jpeg) — a placeholder shows until it exists. */
@@ -39,10 +37,9 @@ export const aboutContent = {
   lead: 'I am an ICT graduate with a background in Applications Development and practical experience building software across web, mobile and desktop platforms.',
   paragraphs: [
     'I enjoy solving problems through software, exploring new technologies and developing applications that address real-world needs. My experience includes working with React, Firebase, Java, Python and SQL, alongside collaborative development exposure through CyberM8.',
-    'Beyond coursework, I have built full applications for real contexts, from an emergency response platform to a booking system for a barbershop in Kimberley, and supported fellow ICT students as a student assistant.',
+    'Beyond coursework, I have built full applications for real contexts, from an emergency response platform to a booking system for a local barbershop, and supported fellow ICT students as a student assistant.',
   ],
   facts: [
-    { label: 'based', value: 'Kimberley, South Africa' },
     { label: 'education', value: 'Advanced Diploma in ICT: Applications Development' },
     { label: 'platforms', value: 'Web · Mobile · Desktop' },
     { label: 'status', value: 'Open to opportunities' },

@@ -7,6 +7,7 @@ export default function Footer() {
         <p>© {new Date().getFullYear()} {profile.name}</p>
         <p>{profile.location}</p>
       </div>
+      <p className="footer__cross" aria-hidden="true">✞</p>
     </footer>
   );
 }

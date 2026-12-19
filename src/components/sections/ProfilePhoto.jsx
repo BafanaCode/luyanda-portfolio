@@ -14,7 +14,6 @@ export default function ProfilePhoto() {
   return (
     <figure className="photo">
       <span className="photo__corner photo__corner--tl mono">[ portrait ]</span>
-      <span className="photo__corner photo__corner--br mono">{profile.location.split(',')[0].toLowerCase()}</span>
       <div className="photo__frame">
         {src ? (
           <img
