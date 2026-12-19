@@ -1,7 +1,6 @@
 import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react';
 import { profile } from '../../data/profile.js';
 import Button from '../ui/Button.jsx';
-import DownloadCvButton from '../ui/DownloadCvButton.jsx';
 import Reveal from '../ui/Reveal.jsx';
 import { GithubIcon, LinkedinIcon } from '../ui/BrandIcons.jsx';
 
@@ -29,7 +28,6 @@ export default function Contact() {
           <p className="contact__location mono"><MapPin size={14} aria-hidden="true" /> {profile.location}</p>
           <div className="contact__actions">
             <Button href={`mailto:${profile.email}`} icon={ArrowRight}>Say hello</Button>
-            <DownloadCvButton />
           </div>
         </Reveal>
 

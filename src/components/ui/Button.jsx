@@ -4,7 +4,6 @@ export default function Button({
   variant = 'primary',
   icon: Icon,
   external = false,
-  download,
   disabled = false,
   className = '',
   children,
@@ -30,7 +29,6 @@ export default function Button({
     <a
       className={classes}
       href={href}
-      download={download}
       {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
       {...rest}
     >

@@ -1,7 +1,6 @@
 import { ArrowDown, FolderOpen } from 'lucide-react';
 import { profile } from '../../data/profile.js';
 import Button from '../ui/Button.jsx';
-import DownloadCvButton from '../ui/DownloadCvButton.jsx';
 import { GithubIcon, LinkedinIcon } from '../ui/BrandIcons.jsx';
 import ProfilePhoto from './ProfilePhoto.jsx';
 import TerminalIntro from './TerminalIntro.jsx';
@@ -45,7 +44,6 @@ export default function Hero() {
 
           <div className="hero__actions enter" style={{ '--enter-delay': '580ms' }}>
             <Button href="#projects" variant="primary" icon={FolderOpen}>Explore Projects</Button>
-            <DownloadCvButton />
             <div className="hero__socials">
               <a className="icon-link" href={profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
                 <GithubIcon />

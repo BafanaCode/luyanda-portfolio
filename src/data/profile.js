@@ -12,8 +12,6 @@ export const profile = {
   /** Drop your portrait at public/images/profile.jpg (also checks .jpeg) — a placeholder shows until it exists. */
   photo: '/images/profile.jpg',
   photoFallbacks: ['/images/profile.jpeg'],
-  /** Place the approved CV PDF at public/files/Luyanda_Nhlapho_CV.pdf. */
-  cv: { href: '/files/Luyanda_Nhlapho_CV.pdf', filename: 'Luyanda_Nhlapho_CV.pdf' },
   intro:
     'Building practical software solutions through thoughtful engineering and modern technologies.',
 };

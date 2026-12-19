@@ -2,38 +2,8 @@ import barberzPreview from '../assets/images/barberz.jpg';
 
 export const featuredProjects = [
   {
-    id: 'alert24',
-    number: '01',
-    name: 'Alert24',
-    subtitle: 'Emergency Management and Response System',
-    summary:
-      'A web-based emergency management platform designed to support incident reporting, tracking and response coordination.',
-    highlights: [
-      'Incident reporting and tracking',
-      'Real-time Firestore updates',
-      'User authentication with role-based access',
-      'Interactive dashboards and data visualisation',
-      'Firestore security rules',
-      'PDF incident report generation',
-    ],
-    meta: [
-      { label: 'type', value: 'Web application' },
-      { label: 'workflow', value: 'Five-stage incident lifecycle' },
-    ],
-    stack: ['React', 'JavaScript', 'Firebase', 'Firestore', 'Recharts', 'Jest', 'React Testing Library'],
-    github: 'https://github.com/BafanaCode/Emergency-Management-And-Response-System',
-    live: 'https://alert24.vercel.app/',
-    preview: {
-      src: '/images/alert24-preview.png',
-      alt: 'Alert24 emergency management and response platform',
-      url: 'alert24.vercel.app',
-      variant: 'lifecycle',
-    },
-    lifecycle: ['Reported', 'Assigned', 'En Route', 'On Scene', 'Resolved'],
-  },
-  {
     id: 'barberz',
-    number: '02',
+    number: '01',
     name: 'BarberZ',
     subtitle: 'Barbershop Booking and Operations Platform',
     summary:
@@ -68,6 +38,36 @@ export const featuredProjects = [
     github: 'https://github.com/BafanaCode/barbershop-booking-system',
     live: 'https://barberz-six.vercel.app/',
     preview: { src: barberzPreview, alt: 'BarberZ landing page showing a barbershop interior', url: 'barberz-six.vercel.app' },
+  },
+  {
+    id: 'alert24',
+    number: '02',
+    name: 'Alert24',
+    subtitle: 'Emergency Management and Response System',
+    summary:
+      'A web-based emergency management platform designed to support incident reporting, tracking and response coordination.',
+    highlights: [
+      'Incident reporting and tracking',
+      'Real-time Firestore updates',
+      'User authentication with role-based access',
+      'Interactive dashboards and data visualisation',
+      'Firestore security rules',
+      'PDF incident report generation',
+    ],
+    meta: [
+      { label: 'type', value: 'Web application' },
+      { label: 'workflow', value: 'Five-stage incident lifecycle' },
+    ],
+    stack: ['React', 'JavaScript', 'Firebase', 'Firestore', 'Recharts', 'Jest', 'React Testing Library'],
+    github: 'https://github.com/BafanaCode/Emergency-Management-And-Response-System',
+    live: 'https://alert24.vercel.app/',
+    preview: {
+      src: '/images/alert24-preview.png',
+      alt: 'Alert24 emergency management and response platform',
+      url: 'alert24.vercel.app',
+      variant: 'lifecycle',
+    },
+    lifecycle: ['Reported', 'Assigned', 'En Route', 'On Scene', 'Resolved'],
   },
 ];
 
