@@ -1,4 +1,4 @@
-import { Code2, Database, Flame, FlaskConical, MonitorSmartphone, Server, Smartphone } from 'lucide-react';
+import { Cloud, Code2, Database, Flame, FlaskConical, MonitorSmartphone, Server, Smartphone, Zap } from 'lucide-react';
 
 const svgProps = {
   width: 15,
@@ -55,10 +55,23 @@ const icons = {
       <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(120 12 12)" />
     </svg>
   ),
+  Vite: () => <Zap size={15} aria-hidden="true" />,
   'Responsive web development': () => <MonitorSmartphone size={15} aria-hidden="true" />,
   Firebase: () => <Flame size={15} aria-hidden="true" />,
   Firestore: () => <Database size={15} aria-hidden="true" />,
+  PostgreSQL: () => <Database size={15} aria-hidden="true" />,
   MySQL: () => <Database size={15} aria-hidden="true" />,
+  Supabase: () => (
+    <svg {...svgProps}>
+      <path d="M13 2 4 14h7l-1 8 10-12h-7l0-8Z" />
+    </svg>
+  ),
+  Vercel: () => (
+    <svg {...svgProps}>
+      <path d="M12 4 21 19H3L12 4Z" />
+    </svg>
+  ),
+  'REST APIs': () => <Cloud size={15} aria-hidden="true" />,
   'Django REST Framework': () => <Server size={15} aria-hidden="true" />,
   Git: () => (
     <svg {...svgProps}>
@@ -74,7 +87,9 @@ const icons = {
     </svg>
   ),
   Jest: () => <FlaskConical size={15} aria-hidden="true" />,
+  Vitest: () => <FlaskConical size={15} aria-hidden="true" />,
   'React Testing Library': () => <FlaskConical size={15} aria-hidden="true" />,
+  'Android SDK': () => <Smartphone size={15} aria-hidden="true" />,
   'Android Studio': () => <Smartphone size={15} aria-hidden="true" />,
   XAMPP: () => <Server size={15} aria-hidden="true" />,
 };

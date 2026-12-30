@@ -16,6 +16,7 @@
   --accent-muted: #3f8f5d;
   --accent-soft: rgba(30, 215, 96, 0.1);
   --accent-contrast: #04130a;
+  --spotlight-color: rgba(30, 215, 96, 0.08);
 
   /* Type */
   --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -55,4 +56,5 @@
   --accent-muted: #2d7a4a;
   --accent-soft: rgba(15, 138, 60, 0.09);
   --accent-contrast: #ffffff;
+  --spotlight-color: rgba(15, 138, 60, 0.045);
 }

@@ -38,14 +38,20 @@ export default function FeaturedProject({ project, flipped }) {
 
         <TagList items={stack} label={`${name} technology stack`} />
 
-        <div className="project__links">
-          <Button href={live} external variant="primary" icon={ExternalLink} aria-label={`Open ${name} live application`}>
-            Live demo
-          </Button>
-          <Button href={github} external variant="ghost" icon={GithubIcon} aria-label={`View ${name} source on GitHub`}>
-            Source
-          </Button>
-        </div>
+        {(live || github) && (
+          <div className="project__links">
+            {live && (
+              <Button href={live} external variant="primary" icon={ExternalLink} aria-label={`Open ${name} live application`}>
+                Live demo
+              </Button>
+            )}
+            {github && (
+              <Button href={github} external variant="ghost" icon={GithubIcon} aria-label={`View ${name} source on GitHub`}>
+                Source
+              </Button>
+            )}
+          </div>
+        )}
       </div>
     </Reveal>
   );

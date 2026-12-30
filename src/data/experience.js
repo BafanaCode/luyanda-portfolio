@@ -1,19 +1,21 @@
 export const experience = [
   {
     id: 'cyberm8',
-    organisation: 'CyberM8 Initiative',
-    role: 'Volunteer Software Developer',
+    organisation: 'CyberM8',
+    subtitle: 'South African cybersecurity non-profit',
+    role: 'Software Developer (Volunteer)',
     period: 'July 2026 – Present',
     kind: 'software',
     description:
-      'Volunteer software development experience within a collaborative development environment at a South African cybersecurity initiative.',
+      'Contributing within a collaborative software development environment as a volunteer developer.',
     points: [],
   },
   {
     id: 'spu-student-assistant',
-    organisation: 'Sol Plaatje University',
+    organisation: 'FASSET Programme',
+    subtitle: 'Sol Plaatje University',
     role: 'Student Assistant',
-    period: 'FASSET Student Assistant Programme',
+    period: '',
     kind: 'support',
     description: '',
     points: [
@@ -25,9 +27,10 @@ export const experience = [
   },
   {
     id: 'spu-esports',
-    organisation: 'Sol Plaatje University',
-    role: 'Secretary-General, SPU eSports Team',
-    period: 'Leadership',
+    organisation: 'SPU eSports Team',
+    subtitle: 'Sol Plaatje University',
+    role: 'Secretary-General',
+    period: '',
     kind: 'esports',
     description: '',
     points: [
@@ -45,7 +48,7 @@ export const education = [
     institution: 'Sol Plaatje University',
     qualification: 'Advanced Diploma in ICT: Applications Development',
     level: 'NQF Level 7',
-    status: 'Completed',
+    status: '2026',
   },
   {
     id: 'diploma',

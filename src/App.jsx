@@ -6,10 +6,12 @@ import Projects from './components/sections/Projects.jsx';
 import Skills from './components/sections/Skills.jsx';
 import Experience from './components/sections/Experience.jsx';
 import Contact from './components/sections/Contact.jsx';
+import MouseSpotlight from './components/ui/MouseSpotlight.jsx';
 
 export default function App() {
   return (
     <>
+      <MouseSpotlight />
       <a className="skip-link" href="#main">Skip to content</a>
       <Navbar />
       <main id="main">

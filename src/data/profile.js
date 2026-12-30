@@ -34,10 +34,10 @@ export const terminalInit = {
 };
 
 export const aboutContent = {
-  lead: 'I am an ICT graduate with a background in Applications Development and practical experience building software across web, mobile and desktop platforms.',
+  lead: "I'm an ICT Applications Development graduate from Sol Plaatje University. My work centres on building applications, understanding how different technologies fit together and finding practical ways to solve problems through code.",
   paragraphs: [
-    'I enjoy solving problems through software, exploring new technologies and developing applications that address real-world needs. My experience includes working with React, Firebase, Java, Python and SQL, alongside collaborative development exposure through CyberM8.',
-    'Beyond coursework, I have built full applications for real contexts, from an emergency response platform to a booking system for a local barbershop, and supported fellow ICT students as a student assistant.',
+    "I've worked with React, JavaScript, Java, Python and SQL across projects including an emergency response platform, a barber booking system and, more recently, an AI-powered notes and task manager built with Supabase and PostgreSQL.",
+    "I'm currently part of the volunteer development team at CyberM8, a South African cybersecurity non-profit, where I'm gaining experience working alongside other developers. Outside of coding, I've spent time tutoring ICT students and helping organise university eSports activities.",
   ],
   facts: [
     { label: 'education', value: 'Advanced Diploma in ICT: Applications Development' },

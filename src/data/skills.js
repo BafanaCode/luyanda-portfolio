@@ -1,10 +1,27 @@
 export const skillGroups = [
-  { title: 'Programming Languages', command: 'languages', items: ['JavaScript', 'Java', 'Python', 'SQL', 'HTML', 'CSS'] },
-  { title: 'Frontend', command: 'frontend', items: ['React', 'Responsive web development'] },
-  { title: 'Backend & Databases', command: 'backend', items: ['Firebase', 'Firestore', 'MySQL', 'Django REST Framework'] },
   {
-    title: 'Development & Testing',
-    command: 'tooling',
-    items: ['Git', 'GitHub', 'Jest', 'React Testing Library', 'Android Studio', 'XAMPP'],
+    title: 'Languages',
+    command: 'languages',
+    items: ['Java', 'JavaScript', 'SQL', 'Python', 'HTML', 'CSS'],
+  },
+  {
+    title: 'Frameworks & Tools',
+    command: 'frameworks',
+    items: [
+      'React',
+      'Vite',
+      'Django REST Framework',
+      'REST APIs',
+      'Git',
+      'GitHub',
+      'Android SDK',
+      'Jest',
+      'Vitest',
+    ],
+  },
+  {
+    title: 'Databases & Cloud',
+    command: 'data',
+    items: ['PostgreSQL', 'MySQL', 'Supabase', 'Firebase', 'Vercel'],
   },
 ];
