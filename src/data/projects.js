@@ -21,6 +21,7 @@ export const featuredProjects = [
       { label: 'testing', value: '21 passing tests' },
     ],
     stack: ['React', 'Vite', 'PostgreSQL', 'Supabase', 'Gemini API', 'Vitest'],
+    github: 'https://github.com/BafanaCode/copilot-desk',
     live: 'https://copilot-desk.vercel.app/',
     preview: {
       src: '/images/copilotdesk.png',
