@@ -1,13 +1,26 @@
-import { ArrowRight, Mail } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { profile } from '../../data/profile.js';
-import Button from '../ui/Button.jsx';
 import Reveal from '../ui/Reveal.jsx';
-import { GithubIcon, LinkedinIcon } from '../ui/BrandIcons.jsx';
 
-const channels = [
-  { label: 'Email', value: profile.email, href: `mailto:${profile.email}`, Icon: Mail },
-  { label: 'LinkedIn', value: 'luyanda-bafana-nhlapho', href: profile.linkedin, Icon: LinkedinIcon, external: true },
-  { label: 'GitHub', value: 'BafanaCode', href: profile.github, Icon: GithubIcon, external: true },
+const links = [
+  {
+    label: 'email',
+    value: profile.email,
+    href: `mailto:${profile.email}`,
+    external: false,
+  },
+  {
+    label: 'linkedin',
+    value: 'luyanda-bafana-nhlapho',
+    href: profile.linkedin,
+    external: true,
+  },
+  {
+    label: 'github',
+    value: 'BafanaCode',
+    href: profile.github,
+    external: true,
+  },
 ];
 
 export default function Contact() {
@@ -17,30 +30,28 @@ export default function Contact() {
         <Reveal>
           <p className="eyebrow">05 / contact</p>
           <h2 className="contact__title" id="contact-title">
-            Let’s build something<span className="accent">.</span>
-            <span className="cursor cursor--large" aria-hidden="true" />
+            Get in touch<span className="accent">.</span>
           </h2>
           <p className="contact__text">
-            I am open to graduate and junior software development opportunities. If you have a role, a project or a
-            question, I would be glad to hear from you.
+            Open to graduate and junior software developer roles, as well as project enquiries.
           </p>
-          <div className="contact__actions">
-            <Button href={`mailto:${profile.email}`} icon={ArrowRight}>Say hello</Button>
-          </div>
         </Reveal>
 
-        <Reveal as="ul" className="contact__channels" delay={120}>
-          {channels.map(({ label, value, href, Icon, external }) => (
-            <li key={label}>
-              <a className="channel" href={href} {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
-                <Icon className="channel__icon" size={20} aria-hidden="true" />
-                <span className="channel__text">
-                  <span className="channel__label mono">{label}</span>
-                  <span className="channel__value">{value}</span>
-                </span>
-                <ArrowRight className="channel__arrow" size={18} aria-hidden="true" />
-              </a>
-            </li>
+        <Reveal as="dl" className="contact__list" delay={100}>
+          {links.map(({ label, value, href, external }) => (
+            <div key={label} className="contact__row">
+              <dt className="contact__label mono">{label}</dt>
+              <dd>
+                <a
+                  className="contact__link"
+                  href={href}
+                  {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                >
+                  <span>{value}</span>
+                  {external && <ArrowUpRight className="contact__arrow" size={16} aria-hidden="true" />}
+                </a>
+              </dd>
+            </div>
           ))}
         </Reveal>
       </div>

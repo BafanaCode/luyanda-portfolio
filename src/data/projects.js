@@ -7,13 +7,12 @@ export const featuredProjects = [
     name: 'CoPilot Desk',
     subtitle: 'AI-Powered Notes & Task Manager',
     summary:
-      'AI-powered notes and task management application that transforms notes into reviewable summaries and actionable tasks. Includes authentication, PostgreSQL database integration and Row Level Security.',
+      'AI-powered notes and task manager with user authentication, protected workspaces and per-user data isolation through Row Level Security.',
     highlights: [
-      'Transforms notes into reviewable summaries and actionable tasks',
-      'User authentication and protected workspace',
-      'PostgreSQL database integration via Supabase',
-      'Row Level Security for per-user data isolation',
-      '21 passing automated tests with Vitest',
+      'Converts free-form notes into reviewable summaries and actionable tasks using the Gemini API',
+      'Structured task tracking linked back to source notes',
+      'Automated test suite written with Vitest',
+      'Frontend built with React and Vite, deployed on Vercel',
     ],
     meta: [
       { label: 'type', value: 'Full-stack web application' },
@@ -35,13 +34,13 @@ export const featuredProjects = [
     name: 'Alert24',
     subtitle: 'Emergency Management & Response System',
     summary:
-      'Emergency reporting and response platform developed as my Advanced Diploma project. Features three role-based user types, emergency management, analytics and PDF reporting.',
+      'Emergency response platform developed as my Advanced Diploma project, supporting incident reporting, role-based access, response tracking and operational reporting.',
     highlights: [
-      'Three role-based user types with authentication',
-      'Emergency incident reporting and lifecycle management',
-      'Interactive dashboards, analytics and mapping',
-      'PDF incident report generation',
-      '141 passing automated tests with Jest',
+      'Three role-based user types with tailored workflows',
+      'Five-stage incident lifecycle from report to resolution',
+      'Analytics dashboards built with Recharts',
+      'Location mapping via Leaflet',
+      'Exportable PDF incident reports',
     ],
     meta: [
       { label: 'type', value: 'Advanced Diploma project' },
@@ -65,16 +64,15 @@ export const featuredProjects = [
     name: 'BarberZ',
     subtitle: 'Kimberley Barber Booking System',
     summary:
-      'Online barber appointment booking platform with customer and administrator functionality. Originally developed as a group academic project and subsequently independently redeveloped and extended.',
+      'Online barber booking platform with customer appointment scheduling and administrator functionality. Originally developed as a group project and later independently redeveloped and extended.',
     highlights: [
-      'Online customer appointment booking',
-      'Administrator management functionality',
-      'Originally built as a group academic project',
-      'Independently redeveloped and extended',
+      'Real-time slot availability backed by Firebase',
+      'Service, schedule and booking management for admins',
+      'Responsive interface across desktop and mobile',
     ],
     meta: [
       { label: 'type', value: 'Web booking platform' },
-      { label: 'roles', value: 'Customer · Administrator' },
+      { label: 'roles', value: 'Customer · Administrator · Barber' },
     ],
     stack: ['React', 'Firebase'],
     github: 'https://github.com/BafanaCode/barbershop-booking-system',

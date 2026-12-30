@@ -6,7 +6,7 @@ export default function About() {
   const { lead, paragraphs, facts } = aboutContent;
 
   return (
-    <Section id="about" label="01 / about" title="Code with intent." className="about">
+    <Section id="about" label="01 / about" title="More than just code." className="about">
       <div className="about__layout">
         <div className="about__body">
           <Reveal as="p" className="about__lead">{lead}</Reveal>

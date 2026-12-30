@@ -7,7 +7,7 @@ export const experience = [
     period: 'July 2026 – Present',
     kind: 'software',
     description:
-      'Contributing within a collaborative software development environment as a volunteer developer.',
+      'Member of the volunteer development team at a South African cybersecurity non-profit, working in a collaborative, team-based environment.',
     points: [],
   },
   {
@@ -15,14 +15,12 @@ export const experience = [
     organisation: 'FASSET Programme',
     subtitle: 'Sol Plaatje University',
     role: 'Student Assistant',
-    period: '',
+    period: 'May 2024 – November 2025',
     kind: 'support',
     description: '',
     points: [
-      'Supported first- and second-year ICT students with coursework',
-      'Provided academic guidance',
-      'Assisted with tutorial bookings',
-      'Supported ICT bootcamp operations and data capturing',
+      'Coordinated weekend ICT bootcamps of 200–400 students per session, capturing application documents and attendance registers to keep programme records accurate; attendees reported that bootcamp content featured in their exams.',
+      'Tutored five ICT students weekly for a semester in web, mobile, software engineering and networking.',
     ],
   },
   {
@@ -30,14 +28,12 @@ export const experience = [
     organisation: 'SPU eSports Team',
     subtitle: 'Sol Plaatje University',
     role: 'Secretary-General',
-    period: '',
+    period: 'February 2025 – Present',
     kind: 'esports',
     description: '',
     points: [
-      'Represented SPU at the USSA eSports National Championships (2023–2026)',
-      'Tournament planning and coordination',
-      'Player recruitment',
-      'Team logistics and student representation',
+      'Manage logistics, planning, and player recruitment for university eSports tournaments.',
+      'Competing member since July 2023; represented Sol Plaatje University at the USSA eSports National Championships four times (2023–2026).',
     ],
   },
 ];
@@ -55,7 +51,7 @@ export const education = [
     institution: 'Sol Plaatje University',
     qualification: 'Diploma in ICT: Applications Development',
     level: 'NQF Level 6',
-    status: '2023 – 2025',
+    status: '2023–2025',
   },
 ];
 

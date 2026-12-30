@@ -6,12 +6,12 @@ export const profile = {
   location: 'Kimberley, Northern Cape, South Africa',
   email: 'bafananhlapho20@gmail.com',
   github: 'https://github.com/BafanaCode',
-  linkedin: 'https://www.linkedin.com/in/luyanda-bafana-nhlapho/',
+  linkedin: 'https://www.linkedin.com/in/luyanda-bafana-nhlapho',
   /** Drop your portrait at public/images/profile.jpg (also checks .jpeg) — a placeholder shows until it exists. */
   photo: '/images/profile.jpg',
   photoFallbacks: ['/images/profile.jpeg'],
   intro:
-    'Building practical software solutions through thoughtful engineering and modern technologies.',
+    'ICT Applications Development graduate building web, mobile and desktop software.',
 };
 
 export const navLinks = [
